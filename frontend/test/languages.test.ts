@@ -11,7 +11,7 @@ import { EDITOR_LANGUAGES, LANGUAGES, pickLanguage, type Table, type Text } from
 
 const names = (t: Text) => [...new Set((typeof t === "string" ? [t] : Object.values(t)).flatMap((s) => [...s!.matchAll(/\{(\w+)\}/g)].map((m) => m[1])))].sort();
 
-cconst TABLES: [string, Table, Table][] = [
+const TABLES: [string, Table, Table][] = [
   ["de", DE as Table, EN as Table],
   ["de-editor", DE_EDITOR as Table, EN_EDITOR as Table],
   ["nl", NL as Table, EN as Table],
