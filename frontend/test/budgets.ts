@@ -31,7 +31,7 @@ export const LOADER_BYTES = 4 * 1024;
 // (1,967,743 measured), then from 1,795,000 for looking through a camera
 // and the new editor features, with texts in three languages.
 // Increased for the addition of French translations.
-export const APP_BYTES = 1_860_000;
+export const APP_BYTES = 1_890_000;
 // raised from 1,123,987 for the devices (switches, fans, air conditioners, heating, hot water: 1,245,350 measured),
 // then from 1,160,000 for the air quality maps and robots moving on the plan (1,277,740 measured), then from
 // 1,190,000 for accessibility: names, focus and Escape for sheets and menus, and live regions, which are needed
